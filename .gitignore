@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw data – download from https://grouplens.org/datasets/movielens/1m/
+ml-1m/
+
+# Large model artifact (523 MB – exceeds GitHub 100 MB limit)
+data/processed/named_models.pkl
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
